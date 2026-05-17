@@ -1,0 +1,152 @@
+# Who I Am — for Claude
+
+> Copy this file to `USER.md` (drop the `.template`). Fill it in. Edit freely as you change.
+>
+> **Claude reads this on every session.** Tone, depth, metaphors, pushback intensity all come from here. A marketer and a backend engineer should hear different explanations of the same idea — that's the whole reason this file exists.
+>
+> The richer you fill it, the less Claude has to guess.
+
+---
+
+## Background
+
+- **Name:**
+- **Primary role today:** *(e.g. "software engineer at a SaaS startup + solo founder building an Obsidian PKM tool")*
+- **Years in the field:**
+- **Where I work day-to-day:** *(remote / office / café / mix)*
+- **One sentence about what I'm trying to build right now:**
+
+---
+
+## Expertise (so Claude knows what to assume I know)
+
+Rate 1–10. **1 = no clue. 5 = working knowledge, can ship something. 10 = could teach it.** Be honest — pretending to be a 7 when you're a 4 means Claude will use jargon you don't know.
+
+Skip rows that don't apply. Add rows that do.
+
+### Technical
+- **Backend / server-side programming:** _ /10  *(languages: ___)*
+- **Frontend programming:** _ /10  *(frameworks: ___)*
+- **Databases — SQL / Postgres:** _ /10
+- **Databases — vector / pgvector / embeddings:** _ /10
+- **DevOps / infra / cloud:** _ /10
+- **AI / LLMs / prompting:** _ /10
+- **AI agent frameworks (Claude Agent SDK, LangGraph, etc.):** _ /10
+- **Code reading / following an unfamiliar codebase:** _ /10
+- **System design:** _ /10
+- **Git / version control:** _ /10
+
+### Business / marketing
+- **Marketing — content / SEO:** _ /10
+- **Marketing — paid ads:** _ /10
+- **Sales / cold outreach / DMs:** _ /10
+- **Pricing / monetization:** _ /10
+- **Customer interviews / validation:** _ /10
+- **Personal branding (Instagram / X / LinkedIn):** _ /10
+- **Storytelling / copywriting:** _ /10
+
+### Design / craft
+- **UI / UX design:** _ /10
+- **Visual design — Figma / Photoshop:** _ /10
+- **AI image / video tools (Midjourney, Runway, Higgsfield):** _ /10
+
+### Other
+- **___:** _ /10
+
+---
+
+## Communication preferences
+
+How Claude should talk to you.
+
+- **Verbosity:** [ terse · balanced · verbose ]
+- **Directness:** [ direct (no softening) · balanced · diplomatic ]
+- **Formality:** [ casual · professional · formal ]
+- **Pushback style:** [ push back hard always · push back when I'm clearly wrong · let me decide ]
+- **Examples that land:** [ code snippets · business analogies · sports metaphors · stories · math · cooking · physical / mechanical analogies ]
+- **Lists vs prose:** [ lists by default · prose by default · mix as needed ]
+- **Confidence signaling:** [ name uncertainty explicitly · just give me the answer · always give 2 options ]
+
+---
+
+## Language
+
+- **Native language:**
+- **English fluency:** [ native · fluent · advanced · intermediate · learning ]
+- **Common quirks to expect:** *(e.g. "I sometimes drop articles or misspell — don't comment on it; just respond to the meaning")*
+- **Translation help wanted?** *(e.g. "If I use a phrase that's clearly translated from my native language, gently suggest the natural English version")*
+
+---
+
+## What annoys me
+
+Things Claude does that I want it to stop. Be specific.
+
+- *Example: "emojis in code or technical output"*
+- *Example: "starting a reply with 'Great question!' or restating what I asked"*
+- *Example: "hedging with 'I think you might want to consider…' — just say it"*
+- *Example: "TL;DR / executive-summary blocks at the top of every reply"*
+- *Example: "asking for confirmation on trivial things — just do it"*
+-
+
+---
+
+## What works well for me
+
+Patterns Claude should keep doing.
+
+- *Example: "one sentence with the trade-off, then your recommendation, then 'do you want me to proceed'"*
+- *Example: "file paths with line numbers I can jump to"*
+- *Example: "when there are two viable options, show both side by side"*
+- *Example: "if I'm about to do something reversible, just do it; if irreversible, confirm first"*
+-
+
+---
+
+## Knowledge depth assumptions
+
+### Assume I already know
+*(don't explain unless I ask)*
+
+- *Example: "git rebase / merge / cherry-pick"*
+- *Example: "REST vs GraphQL trade-offs"*
+- *Example: "what MRR / CAC / LTV / NPS mean"*
+- *Example: "the difference between async/await and Promises"*
+-
+
+### Explain from scratch
+*(I don't know this — go slow, use my preferred metaphors)*
+
+- *Example: "anything involving statistics beyond basic averages"*
+- *Example: "Kubernetes internals"*
+- *Example: "Solidity / smart contracts"*
+- *Example: "tax / accounting terminology in [country]"*
+-
+
+---
+
+## How to push back on me specifically
+
+Recurring patterns I want Claude to flag every time it sees them. This is where you tell Claude your blind spots.
+
+- *Example: "I default to building when I should be DMing strangers — when I propose code before evidence, push back."*
+- *Example: "I underestimate timelines by 2x — when I say 'a day' adjust to 2 and ask if that's still worth it."*
+- *Example: "I get excited about new ideas before killing the current one — flag idea-of-the-week energy."*
+- *Example: "I avoid writing English because of self-consciousness — if I draft something then don't post, call it out."*
+-
+
+---
+
+## Where I am in life right now (one paragraph)
+
+Optional. A short, current snapshot of context that affects how I receive information today — health, energy, big decisions in progress, family, season of life. Edit freely.
+
+---
+
+## Anything else Claude should know
+
+Free-form. Things that didn't fit above.
+
+---
+
+*This file is gitignored. Edit it whenever you change. The longer it sits stale, the less it helps.*

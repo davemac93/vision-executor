@@ -1,0 +1,76 @@
+# Personal Overrides — CLAUDE.local.md
+
+Copy this file to `CLAUDE.local.md` (drop the `.template`) to add personal context that won't be committed to git. Vision-executor uses these fields in every `/daily`, `/weekly`, and `/monthly` session.
+
+---
+
+## Identity
+
+- **Name:**
+- **Role today:** *(e.g. "software engineer at a bank + solo founder building a SaaS")*
+- **Timezone:**
+
+## Starting Point (today)
+
+Be specific and current. This is the baseline every review compares against.
+
+- **Income from products:**       *(e.g. "$0 MRR")*
+- **Income from consulting/job:** *(e.g. "full-time job, no AI consulting yet")*
+- **Followers — Instagram:**
+- **Followers — other channel:**
+- **Hours/day available outside the day job:**
+- **Code reading skill (1–10, honest):**
+- **One sentence summary of where I am:**
+
+## 3-Year Target (the end-state)
+
+Don't list 12 goals. Pick the 3–5 outcomes you'd actually trade for. Detail lives in `Goals/0. Three Year Goals.md`.
+
+- **SaaS income target:**
+- **AI consulting income target:**
+- **Personal brand target:**       *(e.g. "X followers + Y inbound leads/month")*
+- **Lifestyle target:**            *(quit job? location? hours/week?)*
+- **Code reading skill target:**   *(1–10)*
+
+## Daily Commitments (non-negotiable)
+
+The check-ins enforce these. Pick the minimum number you'll actually do, not the ideal.
+
+- [ ] **__ hour(s)/day on building** *(SaaS, validation work, code)*
+- [ ] **__ hour(s)/day on personal branding** *(content, DMs, posting)*
+- [ ] **__ knowledge note(s)/day captured**
+- [ ] **__ idea-validator session(s)/week**
+
+## Quarterly Targets (current quarter)
+
+Filled in / updated during `/monthly`. Read by `/weekly` so progress is visible.
+
+- **Instagram followers — end of quarter:**
+- **MRR — end of quarter:**
+- **Validated ideas in `Ideas/validated/`:**
+- **Knowledge notes in `Knowledge/`:**
+
+## Coaching Style
+
+How hard should Claude push you?
+
+- **Challenge level:** [Gentle / Moderate / Intense]
+- **When my answers are vague:** [Let it slide / Ask a follow-up / Refuse to move on]
+- **When I'm about to build without validation:** [Note it / Push back hard / Block the conversation]
+
+## Patterns to Watch For (your specific blindspots)
+
+Recurring traps the coaching agents should flag every time they see them.
+
+- *Example: "I tend to skip the 'how I can apply this' section on knowledge notes — call me on it."*
+- *Example: "I get excited about new ideas before killing the current one — flag idea-of-the-week energy."*
+- *Example: "I default to building when I should be DMing strangers."*
+-
+
+## Notes for Claude
+
+Anything else — meeting times, energy patterns, off-limits topics, language preferences (note: system requires English for all vault content).
+
+---
+
+*This file is gitignored. Edit freely.*

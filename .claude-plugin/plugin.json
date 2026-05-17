@@ -1,0 +1,29 @@
+{
+  "name": "vision-executor",
+  "version": "0.1.0",
+  "description": "Obsidian + Claude Code accountability system. Three modules: Vision Tracker (goal cascade), Idea Validator (10-question pressure test), Knowledge Base (9 fixed categories).",
+  "author": {
+    "name": "davemac93",
+    "url": "https://github.com/davemac93"
+  },
+  "repository": "https://github.com/davemac93/vision-executor",
+  "license": "MIT",
+  "capabilities": {
+    "commands": true,
+    "agents": true,
+    "skills": true,
+    "hooks": true,
+    "outputStyles": true,
+    "rules": true
+  },
+  "keywords": [
+    "obsidian",
+    "claude-code",
+    "accountability",
+    "goal-cascade",
+    "idea-validation",
+    "knowledge-base",
+    "productivity",
+    "second-brain"
+  ]
+}
